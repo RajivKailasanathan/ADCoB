@@ -1,1 +1,14 @@
+Anomaly Detection in Continous Biomanufacturing
 
+This repository is part of the paper: 'Quantum enhanced ensemble GANs for anomaly detection in conitnous Biomanufacturing' DOI: xxxxxxxxxxxxxxx
+This repository contains:
+1. Data.zip: The benchmark dataset of the continous manuifacturing process of Lovastatin, generated using KT Biologics-1
+  Files marked as 'OMM_N' correspond to normal operations (1000 files)
+  Files named as 'OMM_F' correspond to operations with introduction of sudden faults (100 files)
+2. The codes for anomaly detection framework
+  - utils.py :
+  - models.py : defines the training method including teh wasserstein loss and gradient penalty
+  - gan.py : defines the GAN 
+  - analysis_bootstrapped.ipynb : demonstrates the ensemble methodology for anomaly detection
+
+For access to the simulated quantum distribution or the real quantum distribution: please contact wclements@orcacomputing.com
