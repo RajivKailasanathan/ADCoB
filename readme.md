@@ -1,4 +1,4 @@
-Anomaly Detection in Continous Biomanufacturing
+# Anomaly Detection in Continous Biomanufacturing
 
 This repository is part of the paper: 'Quantum enhanced ensemble GANs for anomaly detection in conitnous Biomanufacturing' DOI: xxxxxxxxxxxxxxx
 
@@ -32,7 +32,7 @@ source venv/bin/activate  # On Windows use `venv\Scripts\activate`
 3. Navigate to the project directory:
 
 ```bash
-cd gan-anomaly-detection
+cd ADCoB
 ```
 
 4. Install the required packages:
